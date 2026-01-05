@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Review</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+<div class="container my-4">
+  <h3 class="text-success">Quiz Review</h3>
+  <div id="review"></div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="quiz-data.js"></script>
+
+<script>
+let topic = localStorage.topic;
+let data = quizData[topic];
+let answers = JSON.parse(localStorage.answers || "[]");
+
+data.forEach((q,i)=>{
+  let ua = answers[i];
+  $("#review").append(`
+    <div class="card p-3 mb-3">
+      <b>Q${i+1}. ${q.q}</b>
+      <p>Your Answer: ${ua !== null && ua !== undefined ? q.options[ua] : "Skipped"}</p>
+      <p class="text-success">Correct: ${q.options[q.ans]}</p>
+    </div>
+  `);
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,221 @@
+/* ================= RESET ================= */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+/* ================= BACKGROUND ================= */
+.quiz-body{
+  min-height:100vh;
+  background:linear-gradient(135deg,#6fdc8c,#4fbf9a);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+  font-family:"Segoe UI", sans-serif;
+}
+
+/* ================= LAYOUT ================= */
+.quiz-wrapper{
+  width:100%;
+  max-width:1100px;
+  display:grid;
+  grid-template-columns: 3.5fr 1.2fr;
+  gap:20px;
+  align-items:stretch;
+}
+
+/* ================= MAIN QUIZ ================= */
+.quiz-main{
+  background:#ffffff;
+  border-radius:18px;
+  padding:32px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.12);
+  display:flex;
+  flex-direction:column;
+}
+
+/* ================= TOP BAR ================= */
+.quiz-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:18px;
+}
+
+.quiz-top h6{
+  font-size:14px;
+  color:#2e7d32;
+  font-weight:600;
+}
+
+/* ================= TIMER ================= */
+.quiz-timer{
+  width:44px;
+  height:44px;
+  border-radius:50%;
+  background:#2e7d32;
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:700;
+}
+
+/* ================= QUESTION ================= */
+.quiz-question{
+  font-size:20px;
+  font-weight:600;
+  margin-bottom:22px;
+}
+
+/* ================= OPTIONS ================= */
+.quiz-options{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:16px;
+}
+
+.option-card{
+  background:#f6f8fa;
+  border-radius:12px;
+  padding:12px 14px;
+  cursor:pointer;
+  border:1px solid #ddd;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.option-card:hover{
+  background:#eef7f1;
+  border-color:#2e7d32;
+}
+
+.option-card input{
+  accent-color:#2e7d32;
+}
+
+/* ================= ACTION BUTTON (FIXED) ================= */
+.quiz-action{
+  margin-top:26px;
+  display:flex;
+  justify-content:center;   /* ✅ CENTER BUTTON */
+}
+
+.quiz-btn{
+  background:#2e7d32;
+  color:#fff;
+  border:none;
+  padding:10px 36px;
+  border-radius:12px;
+  font-weight:600;
+  cursor:pointer;
+  min-width:140px;          /* Same width for Next & Submit */
+  text-align:center;
+}
+
+.quiz-btn:hover{
+  background:#256428;
+}
+
+/* ================= SIDEBAR ================= */
+.quiz-sidebar{
+  background:#ffffff;
+  border-radius:18px;
+  padding:18px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.1);
+  height:100%;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+/* ================= SIDEBAR TITLE ================= */
+.quiz-sidebar h6{
+  font-size:15px;
+  font-weight:600;
+  margin-bottom:14px;
+}
+
+/* ================= PROGRESS ================= */
+.quiz-palette{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:12px;
+  margin-bottom:16px;
+}
+
+.quiz-palette span{
+  width:34px;
+  height:34px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:14px;
+  font-weight:600;
+  color:#fff;
+}
+
+/* ================= STATES ================= */
+.current{ background:#1565c0; }
+.correct{ background:#2e7d32; }
+.wrong{ background:#c62828; }
+.skipped{ background:#0288d1; }
+
+/* ================= LEGEND ================= */
+.quiz-legend{
+  border-top:1px solid #e0e0e0;
+  padding-top:10px;
+  display:flex;
+  gap:14px;
+  justify-content:center;
+}
+
+.legend-item{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  font-size:12px;
+}
+
+.legend-icon{
+  width:16px;
+  height:16px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  font-size:11px;
+  font-weight:700;
+}
+
+.legend-icon.correct{ background:#2e7d32; }
+.legend-icon.wrong{ background:#c62828; }
+.legend-icon.skipped{ background:#0288d1; }
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:900px){
+  .quiz-wrapper{
+    grid-template-columns:1fr;
+  }
+
+  .quiz-options{
+    grid-template-columns:1fr;
+  }
+
+  .quiz-action{
+    justify-content:center;
+  }
+
+  .quiz-sidebar{
+    height:auto;
+    margin-top:10px;
+  }
+}

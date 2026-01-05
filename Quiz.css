@@ -1,0 +1,153 @@
+.topic-card{
+  background:#4caf50;
+  color:#fff;
+  padding:25px;
+  text-align:center;
+  border-radius:12px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.palette span{
+  width:35px;
+  height:35px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  margin:5px;
+  color:#fff;
+}
+
+.current{background:#0d6efd;}
+.correct{background:#198754;}
+.wrong{background:#dc3545;}
+.skipped{background:#0dcaf0;}
+
+.form-check{
+  background:#f8f9fa;
+  padding:10px;
+  border-radius:8px;
+  margin-bottom:10px;
+}
+
+.timer-box{
+  width:45px;
+  height:45px;
+  border-radius:50%;
+  background:#198754;
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:bold;
+}
+
+
+
+/* AUTH BACKGROUND */
+.auth-body{
+  min-height:100vh;
+  /* background:linear-gradient(135deg,#a8e063,#56ab2f); */
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  animation: fadeIn 1s ease-in;
+}
+
+/* CONTAINER */
+.auth-container{
+  width:900px;
+  max-width:95%;
+}
+
+/* CARD */
+.auth-card{
+  display:flex;
+  background:#fff;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 20px 40px rgba(0,0,0,0.2);
+  animation: slideUp 1s ease;
+}
+
+/* IMAGE SIDE */
+.auth-image{
+  width:45%;
+  background:linear-gradient(135deg,#43a047,#66bb6a);
+  color:#fff;
+  text-align:center;
+  padding:40px 20px;
+}
+
+.auth-image img{
+  width:180px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.auth-image h4{
+  margin-top:20px;
+  font-weight:700;
+}
+
+.auth-image p{
+  font-size:14px;
+}
+
+/* FORM SIDE */
+.auth-form{
+  width:55%;
+  padding:40px;
+}
+
+.auth-form input{
+  border-radius:10px;
+  padding:12px;
+  transition:0.3s;
+}
+
+.auth-form input:focus{
+  border-color:#4caf50;
+  box-shadow:0 0 0 0.2rem rgba(76,175,80,.25);
+}
+
+.auth-form button{
+  border-radius:10px;
+  padding:12px;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.auth-form button:hover{
+  transform:translateY(-2px);
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn{
+  from{opacity:0}
+  to{opacity:1}
+}
+
+@keyframes slideUp{
+  from{transform:translateY(40px); opacity:0}
+  to{transform:translateY(0); opacity:1}
+}
+
+@keyframes float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-10px)}
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .auth-card{
+    flex-direction:column;
+  }
+  .auth-image,.auth-form{
+    width:100%;
+  }
+}
+
+
+
+
