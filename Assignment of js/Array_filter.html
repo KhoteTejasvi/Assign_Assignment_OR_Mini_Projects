@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    const products = [
+  { name: "Laptop", inStock: true },
+  { name: "Mobile", inStock: false },
+  { name: "Tablet", inStock: true }
+];
+
+const availableProducts = products.filter(p => p.inStock === true);
+
+console.log(availableProducts);
+
+  </script>
+</body>
+</html>

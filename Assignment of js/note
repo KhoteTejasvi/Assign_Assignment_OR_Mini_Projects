@@ -1,0 +1,9 @@
+Even with 0ms, setTimeout:
+
+Waits until Call Stack is empty
+
+Callback is placed in Callback Queue
+
+Event Loop executes it later
+
+This ensures main content loads first, improving UI performance.
